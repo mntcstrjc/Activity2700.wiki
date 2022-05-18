@@ -1,1 +1,1 @@
-Escape and breathe the air of new places
+Wander often wonder always
